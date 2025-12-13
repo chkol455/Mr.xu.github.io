@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr.xu 简历</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/CSS/zhuye.css">
+</head>
+<body>
+    <!-- 星空背景 -->
+    <div class="stars" id="stars"></div>
+    <!-- 主要内容 -->
+    <div class="container">
+        <!-- 左侧个人信息栏 -->
+        <div class="sidebar">
+            <div class="avatar">
+                <!-- 优先显示 tx.jpg，加载成功后隐藏图标；加载失败则隐藏 img，保留图标作为回退 -->
+                <img src="/static/images/tx.jpg" alt="头像" class="avatar-img"
+                     onload="this.nextElementSibling && (this.nextElementSibling.style.display='none')"
+                     onerror="this.style.display='none'" />
+                <i class="fas fa-user"></i>
+            </div>
+            <h1 class="name">Mr.xu</h1>
+            <div class="school">东营职业学院 | 24数字媒体</div>
+            
+            <div class="tags">
+                <div class="tag">i人</div>
+                <div class="tag">硬核</div>
+                <div class="tag">养生朋克</div>
+            </div>
+            
+            <div class="contact-info">
+                <div class="section-title">
+                    <i class="fas fa-address-card"></i> 联系方式
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>155-XXXX-XXXX</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>mr.xu@example.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>山东省济宁市</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 右侧详细信息 -->
+        <div class="main-content">
+            <h1 class="section-title">
+                <i class="fas fa-user-graduate"></i> 个人简历
+            </h1>
+            
+            <h2 class="section-title">
+                <i class="fas fa-heart"></i> 兴趣爱好
+            </h2>
+            <div class="hobbies">
+                <div class="hobby-item">前端开发</div>
+                <div class="hobby-item">UI设计</div>
+                <div class="hobby-item">视频剪辑</div>
+                <div class="hobby-item">数据分析</div>
+                <div class="hobby-item">动漫游戏</div>
+                <div class="hobby-item">摄影</div>
+            </div>
+            
+            <h2 class="section-title">
+                <i class="fas fa-book"></i> 我所学过的课程
+            </h2>
+            <div class="courses-grid">
+                <div class="course-item">
+                    <div class="course-icon" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <div class="course-name">HTML5/CSS3</div>
+                </div>
+                <div class="course-item">
+                    <div class="course-icon" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <i class="fab fa-vuejs"></i>
+                    </div>
+                    <div class="course-name">Vue.js</div>
+                </div>
+                <div class="course-item">
+                    <div class="course-icon" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="course-name">Python数据分析</div>
+                </div>
+                <div class="course-item">
+                    <div class="course-icon" style="background: linear-gradient(135deg, #a8edea, #fed6e3);">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="course-name">UI设计</div>
+                </div>
+                <div class="course-item">
+                    <div class="course-icon" style="background: linear-gradient(135deg, #d299c2, #fef9d7);">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="course-name">AE视频剪辑</div>
+                </div>
+                <div class="course-item">
+                    <div class="course-icon" style="background: linear-gradient(135deg, #a3bded, #6991c7);">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="course-name">传播学</div>
+                </div>
+            </div>
+            
+                <a href="index.html" class="back-button">
+                    <i class="fas fa-arrow-left"></i> 返回主页
+                </a>
+            
+            <div class="time-display">
+                <i class="far fa-clock"></i> 00:11
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 创建星空效果
+        function createStars() {
+            const starsContainer = document.getElementById('stars');
+            const starCount = 150;
+            
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+                
+                // 随机大小
+                const size = Math.random() * 3;
+                star.style.width = `${size}px`;
+                star.style.height = `${size}px`;
+                
+                // 随机位置
+                star.style.left = `${Math.random() * 100}%`;
+                star.style.top = `${Math.random() * 100}%`;
+                
+                // 随机透明度
+                star.style.opacity = Math.random() * 0.8 + 0.2;
+                
+                // 随机动画延迟
+                star.style.animation = `twinkle ${Math.random() * 5 + 3}s infinite alternate`;
+                
+                starsContainer.appendChild(star);
+            }
+        }
+        
+        // 添加星星闪烁动画
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes twinkle {
+                0% { opacity: 0.2; }
+                100% { opacity: 1; }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // 页面加载完成后创建星星
+        document.addEventListener('DOMContentLoaded', createStars);
+        
+        // 为课程图标添加点击效果
+        document.querySelectorAll('.course-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const courseName = this.querySelector('.course-name').textContent;
+                alert(`您点击了课程: ${courseName}`);
+            });
+        });
+        
+        // 更新时间显示
+        function updateTime() {
+            const now = new Date();
+            const hours = now.getHours().toString().padStart(2, '0');
+            const minutes = now.getMinutes().toString().padStart(2, '0');
+            document.querySelector('.time-display').innerHTML = `<i class="far fa-clock"></i> ${hours}:${minutes}`;
+        }
+        
+        // 初始更新时间
+        updateTime();
+        
+        // 每分钟更新时间
+        setInterval(updateTime, 60000);
+    </script>
+</body>
+</html>

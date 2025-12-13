@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wttAndroid的个人简历</title>
+    <link rel="stylesheet" href="/static/CSS/div.css">
+</head>
+<body>
+    <!-- 星空背景 -->
+    <div class="stars-bg"></div>
+    
+    <!-- 导航栏 -->
+    <nav>
+        <div class="logo">个人简历</div>
+        <!-- 汉堡菜单按钮（仅移动端可见） -->
+        <button class="mobile-menu-btn" aria-label="打开导航" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="hamburger" aria-hidden="true"></span>
+        </button>
+        <ul id="primary-navigation" class="nav-links">
+            <li><a href="#" class="nav-link active" data-page="home">主页</a></li>
+            <li><a href="#" class="nav-link" data-page="projects">项目</a></li>
+            <li><a href="#" class="nav-link" data-page="experience">经验</a></li>
+            <li><a href="#" class="nav-link" data-page="contact">联系</a></li>
+            <li><a href="#" class="nav-link" data-page="blog">博客</a></li>
+            <li><a href="#" class="nav-link" data-page="other">其他</a></li>
+            <li class="theme-toggle-nav">
+                <div class="theme-icon">🌙</div>
+                <div class="toggle-switch">
+                    <input type="checkbox" id="theme-toggle" class="toggle-checkbox">
+                    <label for="theme-toggle" class="toggle-slider"></label>
+                </div>
+                <div class="theme-icon">☀️</div>
+            </li>
+        </ul>
+    </nav>
+    
+    <!-- 页面容器 -->
+    <div class="page-container">
+        <!-- 主页 -->
+        <section id="home" class="page active">
+            <div class="home-page">
+                <div class="profile-sidebar">
+                    <img src="/static/images/tx.jpg" alt="头像" class="profile-avatar">
+                    <h1 class="profile-name">wttAndroid</h1>
+                    <p class="profile-tagline">其实，我的愿望是世界和平！</p>
+                    
+                    <div class="profile-info">
+                        <p><strong>&nbsp;毕业院校: &nbsp;</strong> 东营职业学院</p>
+                        <p><strong>&nbsp;所在城市: &nbsp;</strong> 山东东营</p>
+                        <p><strong>&nbsp;年级: &nbsp;</strong> 27届毕业生</p>
+                    </div>
+                    <a href="zhuye.html" class="contact-btn">查看我</a>
+                </div>
+                <div class="main-content">
+                    <div class="stats-container">
+                        <div class="stat-box">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">完成的个人项目</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">参与的团队项目</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">获奖情况</span>
+                        </div>
+                    </div>
+                    
+                    <div class="story-section">
+                        <h2 class="section-title">我的故事</h2>
+                        <p>I hope I could keep advancing and let my life shine as a precious stone, and let my life shine as a precious stone.</p>
+                    </div>
+                    
+                    <div class="video-resume">
+                        <h2 class="section-title">视频</h2>
+                        <div class="video-placeholder">
+                            <video class="video-player" src="/static/video/ship.mp4" autoplay muted loop playsinline preload="auto"></video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 项目页面 -->
+        <section id="projects" class="page">
+            <div class="portfolio-intro">
+                <h1 class="portfolio-title">PORTFOLIO</h1>
+                <p class="portfolio-subtitle">Great minds have purpose.</p>
+                <a href="#" class="explore-btn">了解一下这些项目吧</a>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">🐰</div>
+                    <div class="project-info">
+                        <h3 class="project-title">兔年大吉主题项目</h3>
+                        <p class="project-tech">HTML/CSS/JavaScript</p>
+                        <div class="project-date">
+                            <span>2022.03.18</span>
+                            <a href="#" class="view-project">进入浏览 →</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">🎓</div>
+                    <div class="project-info">
+                        <h3 class="project-title">毕业设计项目</h3>
+                        <p class="project-tech">Vue/Node.js/MySQL</p>
+                        <div class="project-date">
+                            <span>2022.03.25</span>
+                            <a href="#" class="view-project">进入浏览 →</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">🖼️</div>
+                    <div class="project-info">
+                        <h3 class="project-title">画展海报设计</h3>
+                        <p class="project-tech">Photoshop/Illustrator</p>
+                        <div class="project-date">
+                            <span>2022.04.10</span>
+                            <a href="#" class="view-project">进入浏览 →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 经验页面 -->
+        <section id="experience" class="page">
+            <div class="skills-section">
+                <h2 class="section-title">技能专长</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">web开发</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">ps pr ae</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">python</span>
+                            <span class="skill-percent">50%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 50%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">UI设计</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="experience-section">
+                <h2 class="section-title">工作经历</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2024/9-至今</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">东营职业学院</h3>
+                            <p class="timeline-desc">掌握pr ps ae vscode,python等技能,并考取专业证书</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">2018/9-2019/9</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">济宁技师学院</h3>
+                            <p class="timeline-desc">获得优秀毕业生称号</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 联系页面 -->
+        <section id="contact" class="page">
+            <div class="contact-intro">
+                <h1 class="contact-title">CONTACT</h1>
+                <p class="contact-subtitle">Action speak louder than words.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <span class="social-icon">📱</span>
+                            <span>Gitee: wttAndroid</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <span class="social-icon">💻</span>
+                            <span>GitHub: wttAndroid</span>
+                        </a>
+                    </div>
+                    
+                    <div class="profile-info">
+                        <p><strong>&nbsp;毕业院校:&nbsp;</strong> 东营职业学院</p>
+                        <p><strong>&nbsp;所在城市:&nbsp;</strong> 山东东营</p>
+                        <p><strong>&nbsp;年级:&nbsp;</strong> 27届毕业生</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <div class="form-group">
+                        <label class="form-label" for="name">姓名</label>
+                        <input type="text" id="name" class="form-input" placeholder="请输入您的姓名">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="email">邮箱</label>
+                        <input type="email" id="email" class="form-input" placeholder="请输入您的邮箱">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="message">消息</label>
+                        <textarea id="message" class="form-textarea" placeholder="请输入您想说的话..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">发送消息</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 博客页面 -->
+        <section id="blog" class="page">
+            <div class="blog-intro">
+                <h1 class="blog-title">BLOG</h1>
+                <p class="blog-subtitle">看看我发表的文章吧</p>
+            </div>
+            
+            <div class="tech-stack">
+                <div class="tech-item">Vue</div>
+                <div class="tech-item">HTML</div>
+                <div class="tech-item">CSS</div>
+                <div class="tech-item">JavaScript</div>
+                <div class="tech-item">pr</div>
+                <div class="tech-item">摄影</div>
+                <div class="tech-item">MySQL</div>
+            </div>
+            
+            <div class="featured-article">
+                <div class="article-header">
+                    <h2 class="article-title">Vue CLI(1): npm run build打包优化</h2>
+                    <div class="article-meta">发布于 2023-05-15</div>
+                </div>
+                <div class="article-content">
+                    <p>原因一：vue-cli npm run build 命令打包时默认会把 dependencies 中的依赖统一打包，这就导致打包后的 vendor.js 文件过大，从而使得首次启动时下载 vendor.js 缓慢。</p>
+                    <p>本文将详细介绍如何通过代码分割、懒加载和外部资源引入等方式优化Vue项目的打包体积，提升应用性能。</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 其他页面 -->
+        <section id="other" class="page">
+            <div class="other-intro">
+                <h1 class="other-title">LIFE</h1>
+                <p class="other-subtitle">生活就像巧克力</p>
+            </div>
+            
+            <div class="photo-banner">
+                <div class="banner-text">
+                    <div class="banner-quote">life is like a box of chocolates...</div>
+                    <div class="banner-desc">你永远不知道下一块是什么味道</div>
+                </div>
+            </div>
+            
+            <div class="hobby-stats">
+                <div class="hobby-stat">
+                    <span class="hobby-number">3</span>
+                    <span class="hobby-label">运动</span>
+                </div>
+                <div class="hobby-stat">
+                    <span class="hobby-number">1</span>
+                    <span class="hobby-label">美食</span>
+                </div>
+                <div class="hobby-stat">
+                    <span class="hobby-number">2</span>
+                    <span class="hobby-label">旅行</span>
+                </div>
+            </div>
+            
+            <h2 class="section-title">生活精彩瞬间</h2>
+            <div class="hobby-gallery">
+                <div class="hobby-item">🏃</div>
+                <div class="hobby-item">🍔</div>
+                <div class="hobby-item">✈️</div>
+                <div class="hobby-item">📸</div>
+                <div class="hobby-item">🎮</div>
+                <div class="hobby-item">🎵</div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>© 2025 wttAndroid. 其实，我的愿望是世界和平！</p>
+    </footer>
+
+    <script>
+        // 页面导航功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pages = document.querySelectorAll('.page');
+            
+            // 导航点击事件
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // 移除所有活动状态
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    pages.forEach(page => page.classList.remove('active'));
+                    
+                    // 添加当前活动状态
+                    this.classList.add('active');
+                    const targetPage = this.getAttribute('data-page');
+                    document.getElementById(targetPage).classList.add('active');
+                    
+                    // 滚动到顶部
+                    window.scrollTo(0, 0);
+                });
+            });
+            
+            // 技能进度条动画
+            const skillProgressBars = document.querySelectorAll('.skill-progress');
+            skillProgressBars.forEach(bar => {
+                // 获取宽度值
+                const width = bar.style.width;
+                bar.style.width = '0';
+                
+                // 延迟执行动画
+                setTimeout(() => {
+                    bar.style.width = width;
+                }, 500);
+            });
+            
+            // 夜间模式切换功能
+            const themeToggle = document.getElementById('theme-toggle');
+            const body = document.body;
+            
+            // 检查本地存储中的主题设置
+            if (localStorage.getItem('theme') === 'light') {
+                body.classList.add('light-mode');
+                themeToggle.checked = true;
+            }
+            
+            // 切换主题
+            themeToggle.addEventListener('change', function() {
+                if (this.checked) {
+                    body.classList.add('light-mode');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    body.classList.remove('light-mode');
+                    localStorage.setItem('theme', 'dark');
+                }
+            });
+
+            // 移动端汉堡菜单切换
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const navList = document.querySelector('.nav-links');
+
+            if (mobileMenuBtn && navList) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    const isOpen = navList.classList.toggle('open');
+                    this.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                });
+
+                // 点击任意导航项后收起菜单（移动端友好）
+                document.querySelectorAll('.nav-links .nav-link').forEach(link => {
+                    link.addEventListener('click', function() {
+                        if (navList.classList.contains('open')) {
+                            navList.classList.remove('open');
+                            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
